@@ -1,0 +1,122 @@
+{
+    "1351110606266171537": {
+        "name": "_itsarf",
+        "tt": 0,
+        "area": 1,
+        "level": 2,
+        "xp": 30,
+        "hp": 88,
+        "max_hp": 110,
+        "coins": 999999998620,
+        "capsules": 0,
+        "atk": 1002,
+        "def": 1001,
+        "sword": "Wooden Sword",
+        "armor": "Wooden Armor",
+        "pet": null,
+        "inventory": {
+            "life potion": 0,
+            "dungeon key": 1,
+            "log": 10,
+            "fish": 0
+        },
+        "multipliers": {
+            "xp": 1.0,
+            "coin": 1.0
+        },
+        "cooldowns": {
+            "daily": 0,
+            "weekly": 0
+        }
+    },
+    "1241547940611358750": {
+        "name": "riveroalfs",
+        "tt": 0,
+        "area": 1,
+        "level": 2,
+        "xp": 130,
+        "hp": 28,
+        "max_hp": 110,
+        "coins": 110,
+        "capsules": 0,
+        "atk": 17,
+        "def": 5,
+        "sword": "Wooden Sword",
+        "armor": "Wooden Armor",
+        "pet": null,
+        "inventory": {
+            "life potion": 1,
+            "dungeon key": 0,
+            "log": 10,
+            "fish": 4
+        },
+        "multipliers": {
+            "xp": 1.0,
+            "coin": 1.0
+        },
+        "cooldowns": {
+            "daily": 0,
+            "weekly": 0
+        }
+    },
+    "324620865704558592": {
+        "name": "xkamsu",
+        "tt": 0,
+        "area": 1,
+        "level": 2,
+        "xp": 40,
+        "hp": 63,
+        "max_hp": 110,
+        "coins": 1260,
+        "capsules": 0,
+        "atk": 1005,
+        "def": 800,
+        "sword": "God Sword",
+        "armor": "God Armor",
+        "pet": null,
+        "inventory": {
+            "life potion": 0,
+            "dungeon key": 0,
+            "log": 3,
+            "fish": 0
+        },
+        "multipliers": {
+            "xp": 1.0,
+            "coin": 1.0
+        },
+        "cooldowns": {
+            "daily": 0,
+            "weekly": 0
+        }
+    },
+    "228586807921475584": {
+        "name": "Unknown",
+        "tt": 0,
+        "area": 1,
+        "level": 2,
+        "xp": 0,
+        "hp": 75,
+        "max_hp": 110,
+        "coins": 100,
+        "capsules": 0,
+        "atk": 7,
+        "def": 1,
+        "sword": "Fist",
+        "armor": "Cloth",
+        "pet": null,
+        "inventory": {
+            "life potion": 0,
+            "dungeon key": 0,
+            "log": 6,
+            "fish": 0
+        },
+        "multipliers": {
+            "xp": 1.0,
+            "coin": 1.0
+        },
+        "cooldowns": {
+            "daily": 0,
+            "weekly": 0
+        }
+    }
+}
